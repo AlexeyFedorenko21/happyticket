@@ -1,0 +1,27 @@
+{
+    "fonts" : {
+        "bbi" : "BERGAMASCO BOLD ITALIC",
+        "bb" : "BERGAMASCO BOLD",
+        "bli" : "BERGAMASCO LIGHT ITALIC",
+        "bl" : "BERGAMASCO LIGHT",
+        "bri" : "BERGAMASCO REGULAR ITALIC",
+        "br" : "BERGAMASCO REGULAR",
+        "bsi" : "BERGAMASCO SEMIBOLD ITALIC",
+        "bs" : "BERGAMASCO SEMIBOLD",
+        "bti" : "BERGAMASCO THIN ITALIC",
+        "bt" : "BERGAMASCO THIN",
+        "g" : "GOTHIC",
+        "gb" : "GOTHICB",
+        "gbi" : "GOTHICBI",
+        "gi" : "GOTHICI"
+    },
+    "colors" : {
+       "black" : [0, 0, 0],
+       "white" : [255, 255, 255],
+       "grey" : [175, 171, 171],
+       "beige" : [234, 232, 228],
+       "red" : [255, 47, 31],
+       "blue" : [6, 80, 247],
+       "light-blue" : [189, 236, 255]
+    }
+}

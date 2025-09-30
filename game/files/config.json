@@ -1,0 +1,10 @@
+{
+	"requests" : {
+        "leader-board" : {
+            "url": "./leader-board"
+        },
+        "add-result" : {
+            "url" : "./add-result"
+        }
+    }
+}

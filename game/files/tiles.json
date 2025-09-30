@@ -1,0 +1,71 @@
+{
+	"random" : [
+        ["field", 25],
+        ["forest", 37.5],
+        ["ravine", 50],
+        ["rock", 62.5]
+    ],
+    "tiles" : {
+        "start" : {
+            "money-k" : 3,
+            "money-gk" : 3,
+            "money-g" : 2
+        },
+        "end" : {
+            "money-k" : 3,
+            "money-gk" : 3,
+            "money-g" : 2
+        },
+        "field" : {
+            "researched" : "field",
+            "time-build" : 1,
+            "cost-build" : 1,
+            "money-k" : 1,
+            "money-gk" : 1,
+            "money-g" : 1,
+            "station" : true,
+            "nature" : false
+        },
+        "forest" : {
+            "researched" : "field",
+            "time-build" : 2,
+            "cost-build" : 1.5,
+            "money-k" : 1,
+            "money-gk" : 1,
+            "money-g" : 1,
+            "station" : true,
+            "nature" : true
+        },
+        "ravine" : {
+            "researched" : "ravine",
+            "time-build" : 2,
+            "cost-build" : 1.25,
+            "money-k" : 1.25,
+            "money-gk" : 1.25,
+            "money-g" : 1,
+            "station" : true,
+            "nature" : true
+        },
+        "rock" : {
+            "researched" : "rock",
+            "time-build" : 3,
+            "cost-build" : 2,
+            "money-k" : 1.5,
+            "money-gk" : 1.5,
+            "money-g" : 1,
+            "station" : false,
+            "nature" : true,
+            "animation-change" : true
+        },
+        "plant" : {
+            "researched" : "plant",
+            "time-build" : 1,
+            "cost-build" : 1,
+            "money-k" : 1,
+            "money-gk" : 1,
+            "money-g" : 2,
+            "station" : true,
+            "nature" : false
+        }
+    }
+}
